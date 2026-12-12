@@ -1,0 +1,4 @@
+Split,Chunks,Frames,Frames (%)
+train,71,21665,69.81
+val,15,4500,14.5
+test,15,4868,15.69

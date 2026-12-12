@@ -1,0 +1,140 @@
+{
+  "n_rows": 31033,
+  "n_columns": 12,
+  "columns": [
+    "Side",
+    "Shoulder_Angle",
+    "Elbow_Angle",
+    "Hip_Angle",
+    "Knee_Angle",
+    "Ankle_Angle",
+    "Shoulder_Ground_Angle",
+    "Elbow_Ground_Angle",
+    "Hip_Ground_Angle",
+    "Knee_Ground_Angle",
+    "Ankle_Ground_Angle",
+    "Label"
+  ],
+  "n_classes": 5,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "side_values": [
+    "left"
+  ],
+  "class_counts": {
+    "Jumping Jacks": 5209,
+    "Pull Ups": 6659,
+    "Push Ups": 9764,
+    "Russian Twists": 4404,
+    "Squats": 4997
+  },
+  "class_percent": {
+    "Jumping Jacks": 16.79,
+    "Pull Ups": 21.46,
+    "Push Ups": 31.46,
+    "Russian Twists": 14.19,
+    "Squats": 16.1
+  },
+  "angle_stats": {
+    "Shoulder_Angle": {
+      "count": 31033.0,
+      "mean": 66.522,
+      "std": 60.227,
+      "min": 0.003,
+      "25%": 17.852,
+      "50%": 40.586,
+      "75%": 121.209,
+      "max": 179.992
+    },
+    "Elbow_Angle": {
+      "count": 31033.0,
+      "mean": 114.303,
+      "std": 57.906,
+      "min": 0.001,
+      "25%": 58.9,
+      "50%": 132.999,
+      "75%": 168.77,
+      "max": 179.999
+    },
+    "Hip_Angle": {
+      "count": 31033.0,
+      "mean": 137.466,
+      "std": 57.048,
+      "min": 0.007,
+      "25%": 111.557,
+      "50%": 168.375,
+      "75%": 175.656,
+      "max": 180.0
+    },
+    "Knee_Angle": {
+      "count": 31033.0,
+      "mean": 143.274,
+      "std": 48.042,
+      "min": 0.116,
+      "25%": 123.646,
+      "50%": 168.227,
+      "75%": 177.225,
+      "max": 179.999
+    },
+    "Ankle_Angle": {
+      "count": 31033.0,
+      "mean": 135.212,
+      "std": 53.304,
+      "min": 0.031,
+      "25%": 106.741,
+      "50%": 162.926,
+      "75%": 175.735,
+      "max": 180.0
+    },
+    "Shoulder_Ground_Angle": {
+      "count": 31033.0,
+      "mean": 88.817,
+      "std": 14.546,
+      "min": -90.0,
+      "25%": 90.0,
+      "50%": 90.0,
+      "75%": 90.0,
+      "max": 90.0
+    },
+    "Elbow_Ground_Angle": {
+      "count": 31033.0,
+      "mean": 88.927,
+      "std": 13.857,
+      "min": -90.0,
+      "25%": 90.0,
+      "50%": 90.0,
+      "75%": 90.0,
+      "max": 90.0
+    },
+    "Hip_Ground_Angle": {
+      "count": 31033.0,
+      "mean": 79.409,
+      "std": 42.359,
+      "min": -90.0,
+      "25%": 90.0,
+      "50%": 90.0,
+      "75%": 90.0,
+      "max": 90.0
+    },
+    "Knee_Ground_Angle": {
+      "count": 31033.0,
+      "mean": 75.795,
+      "std": 48.53,
+      "min": -90.0,
+      "25%": 90.0,
+      "50%": 90.0,
+      "75%": 90.0,
+      "max": 90.0
+    },
+    "Ankle_Ground_Angle": {
+      "count": 31033.0,
+      "mean": 68.986,
+      "std": 57.802,
+      "min": -90.0,
+      "25%": 90.0,
+      "50%": 90.0,
+      "75%": 90.0,
+      "max": 90.0
+    }
+  }
+}

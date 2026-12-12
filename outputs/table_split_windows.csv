@@ -1,0 +1,4 @@
+Split,Windows,Jumping Jacks,Pull Ups,Push Ups,Russian Twists,Squats
+train,5871,927,1315,1782,810,1037
+val,1215,243,243,405,162,162
+test,1337,243,243,459,230,162

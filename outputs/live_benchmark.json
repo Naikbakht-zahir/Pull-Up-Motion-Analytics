@@ -1,0 +1,19 @@
+{
+  "frames_streamed": 4868,
+  "frames_scored": 3983,
+  "warmup_frames_per_session": 59,
+  "inference_fps": 3457.9,
+  "mean_latency_ms": 0.353,
+  "p95_latency_ms": 0.367,
+  "live_accuracy_raw": 0.9036,
+  "live_accuracy_smoothed": 0.9071,
+  "hardware": {
+    "cpu": "arm",
+    "system": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.5",
+    "torch": "2.15.0",
+    "cuda": false,
+    "threads": 1
+  },
+  "note": "Replay of held-out test chunks through the causal streaming pipeline (not a camera run)."
+}

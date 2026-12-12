@@ -1,0 +1,16 @@
+Hyperparameter,baseline,improved,final
+description,"Single-frame MLP, 1 hidden layer, no regularisation","Single-frame MLP, 3 hidden layers + BatchNorm + Dropout",Temporal Conv1D + GRU network on 60-frame windows
+input,last frame only (10 static channels),last frame only (10 static channels),60-frame window (10 static + 5 velocity channels)
+loss,CrossEntropy,CrossEntropy (class-weighted),CrossEntropy (class-weighted)
+optimizer,Adam,AdamW,AdamW
+lr,0.001,0.002,0.002
+weight_decay,0.0,0.0001,0.001
+batch_size,128,128,128
+epochs,30,60,60
+dropout,0.0,0.3,0.3
+batch_norm,False,True,True
+label_smoothing,0.0,0.05,0.05
+class_weights,False,True,True
+early_stopping,0,10,10
+scheduler,none,"ReduceLROnPlateau(0.5, patience=4)","ReduceLROnPlateau(0.5, patience=4)"
+augmentation,none,none,Gaussian noise (σ=2°) + per-window angle offset (σ=3°)

@@ -1,0 +1,11 @@
+                precision    recall  f1-score   support
+
+ Jumping Jacks     0.9812    0.8601    0.9167       243
+      Pull Ups     0.7523    1.0000    0.8587       243
+      Push Ups     0.9891    0.9913    0.9902       459
+Russian Twists     0.9490    0.6478    0.7700       230
+        Squats     0.8315    0.9444    0.8844       162
+
+      accuracy                         0.9043      1337
+     macro avg     0.9006    0.8887    0.8840      1337
+  weighted avg     0.9187    0.9043    0.9022      1337
